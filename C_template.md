@@ -1,6 +1,8 @@
 ## Time
 xx/xx/2025 p.m.
 
+## Meeting recorder
+
 ## Attendees
 - [x] Yi Wang
 - [x] Siyi Liu
