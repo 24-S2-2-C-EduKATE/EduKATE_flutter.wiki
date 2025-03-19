@@ -1,0 +1,9 @@
+# Xiao Wen's Scenario: Picture Block Adventure
+
+Xiao Wen clicks the "PICTURE BLOCK" button on the home page, and the system smoothly takes her to the Picture Block page. The application shows an operation interface and various command blocks on the screen, creating an intuitive programming environment for her. Xiao Wen clicks the sidebar button to open the map function, where she can clearly see the current position of the robotic dog on the map.
+
+Xiao Wen drags the "Start" block to the programming area, then continues to drag command blocks like "Move Up," "Move Down," "Move Left," and "Move Right," combining them into a complete instruction sequence. Then Xiao Wen clicks the start button in the top right corner, and the screen immediately displays the message "Program has started!" Whenever a command is executed, the image of the robotic dog moves accordingly on the map, giving her immediate visual feedback. When she wants to pause and end the running program, she clicks the "End" button, and the program stops running with the message "Program has ended!"
+
+She wants to add more interactive fun, so she drags the "Bark" and "Make Sound" blocks. After execution, the robotic dog makes the corresponding sound effects, and the screen displays prompt messages. After completing the current level, the system prompts her that she can enter the next, more challenging level.
+
+In the evening when she returns home, Xiao Wen continues her programming adventure on her tablet. The game runs smoothly on different devices, and the interface perfectly adapts to various screen sizes. Finally, she clicks the small house button in the top left corner and returns smoothly to the home page. This programming experience gives her a basic understanding of programming concepts and inspires her to continue exploring.
