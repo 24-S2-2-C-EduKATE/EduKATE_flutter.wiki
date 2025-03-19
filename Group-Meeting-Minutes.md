@@ -2,5 +2,5 @@ The planning and actions were usually done during the group meetings. The team h
 
 - [G_template](G_template)
 - [G_Week3,2025-03-05](G_Week3,2025‐03‐05)
-- [G_Week4,2025-03-12](G_Week4,2025-03-12)
+- [G_Week4,2025‐03‐12](G_Week4,2025‐03‐12)
 - [G_Week5,2025-03-19](G_Week5,2025-03-19)
