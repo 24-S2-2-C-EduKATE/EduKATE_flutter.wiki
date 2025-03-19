@@ -1,6 +1,6 @@
 # A Persona for a Young Learner
 
-## Xiao Wen, a nine-year-old student
+### Xiao Wen, a nine-year-old student
 
 Xiao Wen, age 9, is a curious third-grade student living in Australia. She has basic experience with educational apps but no programming knowledge. She attends a local primary school where technology is increasingly integrated into the curriculum.
 
