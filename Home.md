@@ -1,7 +1,7 @@
 ## Project Summary
 - [Project Description](Project-Description)
 - [Project Vision](Project-Vision)
-- [Requirement Documents](Requirement-Documents)
+- [Requirement Documents](https://github.com/24-S2-2-C-EduKATE/EduKATE_flutter/blob/3bac94bcf02126750f1cdb3f835dafa068584edb/Picture%20Block%20Infomation.pdf)
 
 ## User Experience Design
 - [User Stories](User-Stories)
