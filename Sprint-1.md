@@ -1,9 +1,9 @@
-# 🏗️ EduKATE Project - Sprint 1: Code Cleanup  
+# EduKATE Project - Sprint 1: Code Cleanup  
 
-## 🎯 Sprint 1 Goals  
+## Sprint 1 Goals  
 In this Sprint, our goal is to **clean up and optimize the code** to improve readability, making it easier for both current team members and future developers to understand and maintain.  
 
-### 📝 Goals List  
+### Goals List  
 1. **Code Review & Identifying Issues**  
    - Every team member will read through the code and mark unclear parts (using `// TODO` comments).  
    - Identify **duplicate code** and analyze if it can be extracted into common functions.  
@@ -38,19 +38,19 @@ In this Sprint, our goal is to **clean up and optimize the code** to improve rea
 
 ---
 
-## 🚀 Deliverables  
-✅ **Cleaned-up codebase** (more readable & maintainable)  
-✅ **Fully functional version** (ensuring all features still work after cleanup)  
+## Deliverables  
+- **Cleaned-up codebase** (more readable & maintainable)  
+- **Fully functional version** (ensuring all features still work after cleanup)  
 
 ---
 
-## 🔄 Version Control & Code Review  
+##  Version Control & Code Review  
 - **Branching Strategy**: All code cleanup will be done in the `refactor/code-cleanup` branch.  
 - **Merge Strategy**: Once all cleanup tasks are completed, changes will be merged into the `main` branch.  
 
 ---
 
-## 📅 Timeline  
+## Timeline  
 | Week | Task | Milestones |
 |------|------|------|
 | Week 1 | Code Review & Issue Marking | Identify parts needing improvement |
@@ -69,4 +69,4 @@ In this Sprint, our goal is to **clean up and optimize the code** to improve rea
 | Siyi Liu | Documentation Refactoring |
 
 ---
-📢 **By the end of Sprint 1, our code will be cleaner, more readable, and better structured for future development! 💪**  
+📢 **By the end of Sprint 1, our code will be cleaner, more readable, and better structured for future development! **  
