@@ -198,15 +198,6 @@ As a user, I want to use the Repeat block to execute a sequence of actions multi
 **Priority**: High  
 
 ### User Story 10
-As a user, I want to receive an error message if I forget to set the repeat count in the Repeat block so that I can correct my mistake and ensure the loop functions correctly.  
-**Acceptance Criteria**:  
-- If I do not place a token in any of the spaces on the Repeat block, an error message is displayed.  
-- The error message clearly indicates that the repeat count has not been set.  
-- The program does not execute the Repeat block until the repeat count is properly set.  
-**Estimated Time**: 4.5 hours  
-**Priority**: Medium  
-
-### User Story 11
 As a user, I want to adjust the number of repetitions by moving the token to different spaces on the Repeat block so that I can easily modify the loop count without rewriting the code.  
 **Acceptance Criteria**:  
 - I can drag and drop the token to different spaces on the Repeat block to change the number of repetitions.  
@@ -215,7 +206,7 @@ As a user, I want to adjust the number of repetitions by moving the token to dif
 **Estimated Time**: 6 hours  
 **Priority**: High  
 
-### User Story 12
+### User Story 11
 As a user, I want to nest Repeat blocks within each other so that I can create complex looping structures for advanced programming tasks.  
 **Acceptance Criteria**:  
 - I can place one Repeat block inside another to create nested loops.  
@@ -224,7 +215,7 @@ As a user, I want to nest Repeat blocks within each other so that I can create c
 **Estimated Time**: 9 hours  
 **Priority**: Medium  
 
-### User Story 13
+### User Story 12
 As a user, I want to see a visual indicator of the current iteration count while the Repeat block is executing so that I can track the progress of the loop.  
 **Acceptance Criteria**:  
 - While the Repeat block is running, a visual indicator (e.g., a counter) shows the current iteration number.  
@@ -233,7 +224,7 @@ As a user, I want to see a visual indicator of the current iteration count while
 **Estimated Time**: 7.5 hours  
 **Priority**: Medium  
 
-### User Story 14
+### User Story 13
 As a user, I want to stop the Repeat block mid-execution if needed so that I can interrupt a long or unnecessary loop.  
 **Acceptance Criteria**:  
 - A "Stop" button or command is available to halt the execution of the Repeat block.  
@@ -241,3 +232,71 @@ As a user, I want to stop the Repeat block mid-execution if needed so that I can
 - The system provides feedback confirming the loop has been stopped.  
 **Estimated Time**: 6 hours  
 **Priority**: Medium  
+
+
+***
+
+# Sprint 3
+### User Story 1
+As a user, I want the outcome space located below the program space to display the results of my program execution, so that I can easily understand the outcome of my actions.  
+**Acceptance Criteria**:  
+- The outcome space updates in real-time to show the results of the program execution.  
+- Successful actions are clearly indicated.  
+- The layout of the outcome space is user-friendly and allows for easy reading of the displayed information. 
+**Estimated Time**: 3 hours  
+**Priority**: High  
+
+### User Story 2
+As a user, I want the outcome space to display any error messages encountered during program execution, so that I can troubleshoot if necessary.  
+**Acceptance Criteria**:  
+- The outcome space shows error messages clearly when encountered.  
+- Error messages are highlighted and easy to distinguish.  
+**Estimated Time**: 2 hours  
+**Priority**: High  
+
+
+### User Story 3
+As a user, I want to receive an error message if I try to run code with only a "Start Virtual" block and no other commands, so that I can correct my program before execution.  
+**Acceptance Criteria**:  
+- If I press the "Play" button with only a "Start Virtual" block and no other blocks, an error message is displayed.  
+- The error message clearly states that no commands are available to execute.  
+- The program does not proceed until additional blocks are added.  
+**Estimated Time**: 4.5 hours  
+**Priority**: Medium  
+
+### User Story 4
+As a user, I want the outcome space to display each action taken by the virtual dog after I press the "Play" button for the "Start Virtual" block, so that I can track the sequence of movements and confirm that the program is executing as intended.  
+**Acceptance Criteria**:  
+- After pressing the "Play" button, the outcome space updates in real-time to show actions such as "go left," "go right," and "reach the destination."  
+- Each action is listed sequentially in the outcome space as it occurs during execution.  
+- The information is presented in a clear and readable format.  
+**Estimated Time**: 6 hours  
+**Priority**: High  
+
+### User Story 5
+As a user, I want to receive an error message if I try to upload code with only a "Start Physical" block and no other commands, so that I can ensure the physical robot has instructions to follow.  
+**Acceptance Criteria**:  
+- If I press the "Upload" button with only a "Start Physical" block and no other blocks, an error message is displayed.  
+- The error message clearly states that no commands are available to execute.  
+- The program does not proceed until additional blocks are added.  
+**Estimated Time**: 4.5 hours  
+**Priority**: Medium  
+
+### User Story 6
+As a user, I want the system to return a corresponding string for each block executed in the background after I press the "Upload" button for the "Start Physical" block, so that I can verify the commands being sent to the physical robot.  
+**Acceptance Criteria**:  
+- After pressing the "Upload" button, the system generates and displays a string for each block executed, indicating the actions performed by the physical robot.  
+- The strings are logged in real-time and are easily accessible for review.  
+- Each string accurately reflects the block's function and the command sent to the robot.  
+**Estimated Time**: 7 hours  
+**Priority**: High  
+
+### User Story 7
+As a user, I want the process of executing each block to be perfectly transmitted after I press the "Upload" button for the "Start Physical" block, so that I can ensure that the commands are accurately sent to the physical robot in the correct order.  
+**Acceptance Criteria**:  
+- After pressing the "Upload" button, the system captures and logs the execution order of each block in real-time.  
+- Each block executed results in a corresponding string being returned, accurately reflecting the action performed.  
+- The strings are displayed in the outcome space in the exact sequence they were executed.  
+- There are no discrepancies between the order of blocks executed and the strings returned.  
+**Estimated Time**: 8 hours  
+**Priority**: High  
