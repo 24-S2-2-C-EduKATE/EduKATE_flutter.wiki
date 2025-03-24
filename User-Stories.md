@@ -106,49 +106,14 @@ As a user, I want to click the small house button in the top left corner to retu
 
 
 ### User Story 12
-As a developer, I want to refactor the codebase to simplify the architecture and remove redundant code so that the code is more maintainable and scalable.  
+As a user, I want the application to be more efficient and responsive so that I can have a better experience using it. 
 **Acceptance Criteria**:  
-- The codebase is restructured to adhere to a modular and clean architecture, improving overall organization.  
-- Redundant or unused code is identified and removed, enhancing readability and performance.  
-- The refactored code undergoes thorough testing to ensure that no existing functionality is broken.  
+- The application runs smoothly without unnecessary delays or errors.
+- Any redundant features or code that slow down performance are removed. 
+- The application is thoroughly tested to ensure that all functions work as expected.
 **Estimated Time**: 12 hours  
 **Priority**: High  
 
-### User Story 13
-As a developer, I want to add meaningful comments to all functions and structures so that other developers can easily understand the code.  
-**Acceptance Criteria**:  
-- Every function and structure in the codebase includes clear and concise comments documenting its purpose and functionality.  
-- Comments detail the parameters and return values of functions to facilitate better understanding.  
-- Comments are regularly updated whenever the code is modified to ensure ongoing accuracy and clarity.  
-**Estimated Time**: 8 hours  
-**Priority**: High  
-
-### User Story 14
-As a developer, I want to implement consistent naming conventions for variables, functions, and files so that the codebase is easier to navigate and understand.  
-**Acceptance Criteria**:  
-- All variables, functions, and files consistently follow an agreed-upon naming convention (e.g., camelCase, PascalCase, or snake_case).  
-- The established naming convention is documented and shared with the team for future reference and adherence.  
-- Existing code is reviewed and updated to align with the new naming conventions to maintain uniformity across the codebase.  
-**Estimated Time**: 6 hours  
-**Priority**: Medium  
-
-### User Story 15
-As a developer, I want to break down large functions into smaller, reusable components so that the code is more modular and easier to test.  
-**Acceptance Criteria**:  
-- Functions with more than 20 lines of code are identified and refactored into smaller, single-responsibility functions.  
-- Reusable components are extracted and organized into shared utility files for better accessibility.  
-- Unit tests are created for the new smaller functions to ensure that their functionality is preserved and reliable.  
-**Estimated Time**: 10 hours  
-**Priority**: High  
-
-### User Story 16
-As a developer, I want to create a centralized wiki for documentation so that it is easier for team members to find and reference information.  
-**Acceptance Criteria**:  
-- A new wiki is established containing comprehensive documentation on the codebase, processes, and best practices.  
-- The wiki is structured for easy navigation, allowing users to quickly find relevant topics and information.  
-- Team members are encouraged to contribute to and update the wiki to ensure that it remains current and useful.  
-**Estimated Time**: 5 hours  
-**Priority**: Medium
 
 ***
 
@@ -196,24 +161,6 @@ As a user, I want to use the "Start Physical" block to upload and execute code o
 **Priority**: High  
 
 ### User Story 6
-As a user, I want to receive an error message if I try to run code with only a "Start Virtual" block and no other commands so that I can correct my program before execution.  
-**Acceptance Criteria**:  
-- If I press the "Play" button with only a "Start Virtual" block and no other blocks, an error message is displayed.  
-- The error message clearly states that no commands are available to execute.  
-- The program does not proceed until additional blocks are added.  
-**Estimated Time**: 4.5 hours  
-**Priority**: Medium  
-
-### User Story 7
-As a user, I want to receive an error message if I try to upload code with only a "Start Physical" block and no other commands so that I can ensure the physical robot has instructions to follow.  
-**Acceptance Criteria**:  
-- If I press the "Upload" button with only a "Start Physical" block and no other blocks, an error message is displayed.  
-- The error message clearly states that no commands are available to execute.  
-- The program does not proceed until additional blocks are added.  
-**Estimated Time**: 4.5 hours  
-**Priority**: Medium  
-
-### User Story 8
 As a user, I want to switch between the "Start Virtual" and "Start Physical" blocks seamlessly so that I can test my code in the virtual environment before applying it to the physical robot.  
 **Acceptance Criteria**:  
 - I can easily replace the "Start Virtual" block with the "Start Physical" block (and vice versa) without breaking the code structure.  
@@ -222,16 +169,7 @@ As a user, I want to switch between the "Start Virtual" and "Start Physical" blo
 **Estimated Time**: 9 hours  
 **Priority**: High  
 
-### User Story 9
-As a user, I want to see a visual indicator when the "Start Virtual" or "Start Physical" block is active so that I can easily identify which mode my program is running in.  
-**Acceptance Criteria**:  
-- When the "Start Virtual" block is active, a visual indicator (e.g., a highlighted border or icon) shows that the program is in virtual mode.  
-- When the "Start Physical" block is active, a different visual indicator shows that the program is in physical mode.  
-- The indicators are clear and do not interfere with the user interface.  
-**Estimated Time**: 6 hours  
-**Priority**: Medium  
-
-### User Story 10
+### User Story 7
 As a user, I want to ensure that the "Start Virtual" block is excluded from the code when uploading to the physical robot so that the physical dog only executes relevant commands.  
 **Acceptance Criteria**:  
 - The system automatically removes or ignores the "Start Virtual" block when the "Upload" button is pressed.  
@@ -240,24 +178,7 @@ As a user, I want to ensure that the "Start Virtual" block is excluded from the 
 **Estimated Time**: 7.5 hours  
 **Priority**: High  
 
-### User Story 11
-As a user, I want to see a confirmation message before executing code with the "Start Physical" block so that I can ensure the physical robot is ready to perform the actions.  
-**Acceptance Criteria**:  
-- When I press the "Upload" button, a confirmation message appears asking if I want to proceed with executing the code on the physical robot.  
-- The message includes a summary of the commands to be executed.  
-- I can cancel the upload if needed.  
-**Estimated Time**: 6 hours  
-**Priority**: Medium  
-
-### User Story 12
-As a user, I want to see a preview of the virtual dog's actions on the map when using the "Start Virtual" block so that I can verify the program's logic before applying it to the physical robot.  
-**Acceptance Criteria**:  
-- When I press the "Play" button, the virtual dog executes the commands in real-time on the map.  
-- The preview mode is intuitive and easy to use.  
-**Estimated Time**: 10.5 hours  
-**Priority**: High  
-
-### User Story 13
+### User Story 8
 As a user, I want to ensure that the "Start Physical" block is excluded from the code when running in the virtual environment so that the virtual dog only executes relevant commands.  
 **Acceptance Criteria**:  
 - The system automatically removes or ignores the "Start Physical" block when the "Play" button is pressed.  
@@ -267,7 +188,7 @@ As a user, I want to ensure that the "Start Physical" block is excluded from the
 **Priority**: High
 
 
-### User Story 14
+### User Story 9
 As a user, I want to use the Repeat block to execute a sequence of actions multiple times so that I can automate repetitive tasks in my program.  
 **Acceptance Criteria**:  
 - The Repeat block allows me to enclose a sequence of blocks that will be executed repeatedly.  
@@ -276,7 +197,7 @@ As a user, I want to use the Repeat block to execute a sequence of actions multi
 **Estimated Time**: 7.5 hours  
 **Priority**: High  
 
-### User Story 15
+### User Story 10
 As a user, I want to receive an error message if I forget to set the repeat count in the Repeat block so that I can correct my mistake and ensure the loop functions correctly.  
 **Acceptance Criteria**:  
 - If I do not place a token in any of the spaces on the Repeat block, an error message is displayed.  
@@ -285,7 +206,7 @@ As a user, I want to receive an error message if I forget to set the repeat coun
 **Estimated Time**: 4.5 hours  
 **Priority**: Medium  
 
-### User Story 16
+### User Story 11
 As a user, I want to adjust the number of repetitions by moving the token to different spaces on the Repeat block so that I can easily modify the loop count without rewriting the code.  
 **Acceptance Criteria**:  
 - I can drag and drop the token to different spaces on the Repeat block to change the number of repetitions.  
@@ -294,7 +215,7 @@ As a user, I want to adjust the number of repetitions by moving the token to dif
 **Estimated Time**: 6 hours  
 **Priority**: High  
 
-### User Story 17
+### User Story 12
 As a user, I want to nest Repeat blocks within each other so that I can create complex looping structures for advanced programming tasks.  
 **Acceptance Criteria**:  
 - I can place one Repeat block inside another to create nested loops.  
@@ -303,7 +224,7 @@ As a user, I want to nest Repeat blocks within each other so that I can create c
 **Estimated Time**: 9 hours  
 **Priority**: Medium  
 
-### User Story 18
+### User Story 13
 As a user, I want to see a visual indicator of the current iteration count while the Repeat block is executing so that I can track the progress of the loop.  
 **Acceptance Criteria**:  
 - While the Repeat block is running, a visual indicator (e.g., a counter) shows the current iteration number.  
@@ -312,7 +233,7 @@ As a user, I want to see a visual indicator of the current iteration count while
 **Estimated Time**: 7.5 hours  
 **Priority**: Medium  
 
-### User Story 19
+### User Story 14
 As a user, I want to stop the Repeat block mid-execution if needed so that I can interrupt a long or unnecessary loop.  
 **Acceptance Criteria**:  
 - A "Stop" button or command is available to halt the execution of the Repeat block.  
