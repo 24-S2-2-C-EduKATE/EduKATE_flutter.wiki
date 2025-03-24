@@ -106,7 +106,7 @@ As a user, I want to click the small house button in the top left corner to retu
 
 
 ### User Story 12
-As a user, I want the application to be more efficient and responsive so that I can have a better experience using it. 
+As a user, I want the application to be more efficient and responsive so that I can have a better experience using it.  
 **Acceptance Criteria**:  
 - The application runs smoothly without unnecessary delays or errors.
 - Any redundant features or code that slow down performance are removed. 
@@ -242,7 +242,7 @@ As a user, I want the outcome space located below the program space to display t
 **Acceptance Criteria**:  
 - The outcome space updates in real-time to show the results of the program execution.  
 - Successful actions are clearly indicated.  
-- The layout of the outcome space is user-friendly and allows for easy reading of the displayed information. 
+- The layout of the outcome space is user-friendly and allows for easy reading of the displayed information.   
 **Estimated Time**: 3 hours  
 **Priority**: High  
 
