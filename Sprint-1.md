@@ -58,5 +58,15 @@ In this Sprint, our goal is to **clean up and optimize the code** to improve rea
 | Week 3 | Code Readability | Ensure readability, functionality, and maintainability |
 
 ---
+## Team Responsibility  
+| Name | Role |
+|------|------|
+| Dong-Jhang, Wu | Code Refactoring |
+| Rifang Zhou | Code Refactoring |
+| Wenhui Shi | Documentation Refactoring |
+| Wenjing Qi | Documentation Refactoring |
+| Yi Wang | Documentation Refactoring |
+| Siyi Liu | Documentation Refactoring |
 
+---
 📢 **By the end of Sprint 1, our code will be cleaner, more readable, and better structured for future development! 💪**  
