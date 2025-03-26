@@ -4,7 +4,7 @@ As a user, I want to click the "PICTURE BLOCK" button on the home page so that I
 **Acceptance Criteria**:  
 - When I click the "PICTURE BLOCK" button on the home page, I will be taken to the Picture Block page.  
 - The transition to the Picture Block page should be smooth and intuitive, with clear navigation.  
-**Estimated Time**: 3 hours  
+**Estimated Time**: 2 hours  
 **Priority**: High  
 
 
@@ -13,7 +13,7 @@ As a user, I want to open the map by clicking the sidebar button so that I can s
 **Acceptance Criteria**:  
 - When clicking the sidebar button, the map will open.
 - Can clearly see the position of the robotic dog on the map.  
-**Estimated Time**: 4 hours  
+**Estimated Time**: 3 hours  
 **Priority**: Medium  
 
 
@@ -23,7 +23,7 @@ As a user, I want to progress to the next level after completing a stage so that
 **Acceptance Criteria**:  
 - After completing the current level, the system will prompt me to enter the next level.  
 - The difficulty will gradually increase, adding new obstacles or tasks.  
-**Estimated Time**: 6 hours  
+**Estimated Time**: 4 hours  
 **Priority**: High  
 
 
@@ -32,7 +32,7 @@ As a user, I want to progress to the next level after completing a stage so that
 As a user, I want the dog’s image to move according to the instructions when I drag the command blocks, so that I can visually see the effect of my commands.  
 **Acceptance Criteria**:  
 - Every time a command is executed, the robotic dog’s image will move to the corresponding position based on the instructions.  
-**Estimated Time**: 5 hours  
+**Estimated Time**: 4 hours  
 **Priority**: High  
 
 
@@ -42,7 +42,7 @@ As a user, I want to open the game on different platforms (like mobile, tablet, 
 **Acceptance Criteria**:  
 - The game runs smoothly on different devices, whether on Android or iOS mobile/tablet, or Windows and Mac computers.  
 - The user interface adapts well to different screen sizes, maintaining good usability.  
-**Estimated Time**: 10 hours  
+**Estimated Time**: 2 hours  
 **Priority**: High  
 
 
@@ -52,7 +52,7 @@ As a user, I want to start the robotic dog's program by dragging the "Start" blo
 **Acceptance Criteria**:  
 - When I drag the "Start" block and execute it, the robotic dog's program will start and be ready to accept further commands.  
 - A message will pop up on the screen saying, "Program has started!"  
-**Estimated Time**: 3 hours  
+**Estimated Time**: 2 hours  
 **Priority**: High  
 
 
@@ -62,7 +62,7 @@ As a user, I want to stop the robotic dog's program by clicking the "End" button
 **Acceptance Criteria**:  
 - When I click the "End" button, the robotic dog's actions will stop, and the program will end.  
 - A message will pop up on the screen saying, "Program has ended!"  
-**Estimated Time**: 3 hours  
+**Estimated Time**: 2 hours  
 **Priority**: High  
 
 
@@ -72,7 +72,7 @@ As a user, I want to make the robotic dog bark by dragging the "Bark" block so t
 **Acceptance Criteria**:  
 - When I drag the "Bark" block and execute it, the robotic dog will make the corresponding barking sound.  
 - A message will pop up on the screen saying, "The dog is barking!" to enhance feedback.  
-**Estimated Time**: 4 hours  
+**Estimated Time**: 3 hours  
 **Priority**: Medium  
 
 
@@ -82,7 +82,7 @@ As a user, I want to make the robotic dog produce different sounds by dragging t
 **Acceptance Criteria**:  
 - When I drag the "Make Sound" block and select a specific sound, the robotic dog will produce the corresponding sound based on my choice.  
 - A message will pop up on the screen saying, "The dog made a sound!" to enhance the interactive experience.  
-**Estimated Time**: 5 hours  
+**Estimated Time**: 4 hours  
 **Priority**: Medium  
 
 
@@ -93,7 +93,7 @@ As a user, I want to control the movements of the robotic dog on the map by drag
 - The user can create commands by dragging blocks such as "Move Up," "Move Down," "Move Left," and "Move Right."  
 - The commands can link together in the puzzle area to form a complete instruction.  
 - The dog on the map will move according to the commands.  
-**Estimated Time**: 8 hours  
+**Estimated Time**: 4 hours  
 **Priority**: High  
 
 ### User Story 11
@@ -111,7 +111,7 @@ As a user, I want the application to be more efficient and responsive so that I 
 - The application runs smoothly without unnecessary delays or errors.
 - Any redundant features or code that slow down performance are removed. 
 - The application is thoroughly tested to ensure that all functions work as expected.
-**Estimated Time**: 12 hours  
+**Estimated Time**: 8 hours  
 **Priority**: High  
 
 
