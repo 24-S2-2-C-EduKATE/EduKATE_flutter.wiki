@@ -162,11 +162,13 @@ As a user, I want to use the "Start Physical" block to upload and execute code o
 
 ### User Story 6
 As a user, I want to differentiate between the specialized blocks for "Start Virtual" and "Start Physical" so that I can intuitively identify and use specific commands relevant to each environment. 
-**Acceptance Criteria**:
+
+**Acceptance Criteria**: 
 - The "Start Virtual" block allows for specific commands (e.g., moving up, down, left, right) that are designed for virtual execution.
-- The "Start Physical" block contains a different set of commands that are suitable for physical execution.
+- The "Start Physical" block contains a different set of commands that are suitable for physical execution. 
+
 **Estimated Time:** 4.5 hours  
-**Priority:** High
+**Priority:** High 
 
 ### User Story 7
 As a user, I want to ensure that the "Start Virtual" block is excluded from the code when uploading to the physical robot so that the physical dog only executes relevant commands.  
@@ -302,10 +304,12 @@ As a user, I want the process of executing each block to be perfectly transmitte
 
 ### User Story 8
 As a user, I want to receive an error message if I place commands in the wrong context by using specialized blocks after the "Start Physical" or "Start Virtual" blocks, so that I can ensure correct command usage. 
-**Acceptance Criteria**:
-- If a specialized block that is only valid for "Start Virtual" is placed after the "Start Physical" block, an error message is displayed.
-- If a specialized block that is only valid for "Start Physical" is placed after the "Start Virtual" block, an error message is displayed.
-- The error message clearly states the nature of the restriction and provides guidance on correct usage.
-- The program does not proceed until the errors are resolved.
+
+**Acceptance Criteria**: 
+- If a specialized block that is only valid for "Start Virtual" is placed after the "Start Physical" block, an error message is displayed. 
+- If a specialized block that is only valid for "Start Physical" is placed after the "Start Virtual" block, an error message is displayed. 
+- The error message clearly states the nature of the restriction and provides guidance on correct usage. 
+- The program does not proceed until the errors are resolved. 
+
 **Estimated Time:** 4.5 hours  
 **Priority:** Medium
