@@ -2,7 +2,7 @@
 # Team Responsibility  
 | Name | Role |
 |------|------|
-| Dong-Jhang, Wu | Backend mangement |
+| Dong-Jhang, Wu | Project Manager, Backend mangement |
 | Rifang Zhou | Backend developer |
 | Yi Wang | Backend developer |
 | Siyi Liu | Project Manager, Backend developer |
