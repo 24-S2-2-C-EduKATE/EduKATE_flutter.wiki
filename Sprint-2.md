@@ -4,13 +4,15 @@
 <html>
 <body>
 <!--StartFragment--><h2 class="header-uGmlgo auto-hide-last-sibling-br" style="-webkit-font-smoothing: antialiased; box-sizing: border-box; -webkit-tap-highlight-color: rgba(0, 0, 0, 0); margin-bottom: var(--md-box-samantha-h2-margin-bottom) !important; padding-bottom: 0.3em; font-weight: 700; line-height: var(--md-box-samantha-h2-line-height); margin-top: var(--md-box-samantha-h2-margin-top); font-size: var(--md-box-samantha-h2-font-size); color: rgb(0, 0, 0); overflow-anchor: auto; font-family: Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;SF Pro SC&quot;, &quot;SF Pro Display&quot;, &quot;SF Pro Icons&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">📌 Task Allocation</h2><div class="auto-hide-last-sibling-br table-container-cVc1zm" style="-webkit-font-smoothing: antialiased; box-sizing: border-box; -webkit-tap-highlight-color: rgba(0, 0, 0, 0); border: 1px solid var(--s-color-border-tertiary,rgba(0,0,0,.08)); border-radius: 12px; margin-bottom: 8px; max-width: 100%; overflow: auto; scrollbar-color: var(--scrollbar-color,#ccc) transparent; width: fit-content; overflow-anchor: auto; color: rgb(0, 0, 0); font-family: Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;SF Pro SC&quot;, &quot;SF Pro Display&quot;, &quot;SF Pro Icons&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">
-Task | Description | Assignees
--- | -- | --
-Drag Interaction | Optimize block dragging responsiveness | 1–2 Members
-Block Connection | Improve snapping and linking behavior | 1–2 Members
-Execution Logic | Implement environment-based code execution | 2 Members
-Repeat Block Features | Support repeat logic, nesting, stop, and indicators | 2–3 Members
-UI Enhancement | Improve visual design and consistency | 1–2 Members
+## 📌 Task Allocation  
+
+| Task               | Description                                      | Assignees        |  
+|--------------------|--------------------------------------------------|------------------|  
+| Drag Interaction   | Optimize block dragging responsiveness          | **1–2 Members**  |  
+| Block Connection   | Improve snapping and linking behavior           | **1–2 Members**  |  
+| Execution Logic    | Implement environment-based code execution      | **2 Members**    |  
+| Repeat Block Features | Support repeat logic, nesting, stop, and indicators | **2–3 Members** |  
+| UI Enhancement     | Improve visual design and consistency           | **1–2 Members**  |  
 
 </div><!--EndFragment-->
 </body>
