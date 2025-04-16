@@ -26,11 +26,11 @@ In this sprint, our objective is to enhance the interactivity and functionality 
 ## 📌 Task Allocation  
 | Task                | Description                                      | Assignees        |  
 |---------------------|--------------------------------------------------|------------------|  
-| Drag Interaction    | Optimize block dragging responsiveness          | **1–2 Members**  |  
-| Block Connection    | Improve snapping and linking behavior           | **1–2 Members**  |  
-| Execution Logic     | Implement environment-based code execution      | **2 Members**    |  
-| Repeat Block Features | Support repeat logic, nesting, stop, and indicators | **2–3 Members** |  
-| UI Enhancement      | Improve visual design and consistency           | **1–2 Members**  |  
+| Drag Interaction    | Optimize block dragging responsiveness          | **1 Members**  |  
+| Block Connection    | Improve snapping and linking behavior           | **11 Members**  |  
+| Execution Logic     | Implement environment-based code execution      | **1 Members**    |  
+| Repeat Block Features | Support repeat logic, nesting, stop, and indicators | **2 Members** |  
+| UI Enhancement      | Improve visual design and consistency           | **1 Members**  |  
 
 ## Deliverables  
 - Smoother block interactions (dragging, snapping, and linking)  
