@@ -1,9 +1,24 @@
-# Xiao Wen's Scenario: Picture Block Adventure
+# 🧒 Mei Lin's Scenario: Picture Block Adventure
+Mei Lin taps the "PICTURE BLOCK" button on the home page, and the app smoothly brings her to the colorful Picture Block interface. On the screen, she sees a simple workspace with big, friendly-looking blocks on one side, and a cute animated map on the other. A small robotic animal is shown on the map, ready to move.
 
-Xiao Wen clicks the "PICTURE BLOCK" button on the home page, and the system smoothly takes her to the Picture Block page. The application shows an operation interface and various command blocks on the screen, creating an intuitive programming environment for her. Xiao Wen clicks the sidebar button to open the map function, where she can clearly see the current position of the robotic dog on the map.
+Excited, Mei Lin drags the “Start” block into the programming space. Then, she picks other blocks like “Move Up,” “Move Down,” and “Make Sound,” snapping them together like puzzle pieces. The drag-and-drop interaction is easy for her little fingers to manage, and she giggles when the dog avatar starts walking on the map after she clicks the big green “Start” button.
 
-Xiao Wen drags the "Start" block to the programming area, then continues to drag command blocks like "Move Up," "Move Down," "Move Left," and "Move Right," combining them into a complete instruction sequence. Then Xiao Wen clicks the start button in the top right corner, and the screen immediately displays the message "Program has started!" Whenever a command is executed, the image of the robotic dog moves accordingly on the map, giving her immediate visual feedback. When she wants to pause and end the running program, she clicks the "End" button, and the program stops running with the message "Program has ended!"
+Every time a block runs, the app shows a fun message like “Let’s go!” or “Woof!” and the pet responds by moving or making sounds. Mei Lin claps happily when she sees the result of her code right away. When she wants to stop, she taps the “End” block, and the program wraps up with a final message and a cheerful animation.
 
-She wants to add more interactive fun, so she drags the "Bark" and "Make Sound" blocks. After execution, the robotic dog makes the corresponding sound effects, and the screen displays prompt messages. After completing the current level, the system prompts her that she can enter the next, more challenging level.
+Curious to try more, Mei Lin explores the side menu and adds new blocks like “Jump” or “Bark.” She doesn’t read much text yet, but the colorful icons and friendly symbols help her understand what each block does. When she finishes the current challenge, the system gently suggests a new level that’s just a bit harder, making her feel ready for the next adventure.
 
-In the evening when she returns home, Xiao Wen continues her programming adventure on her tablet. The game runs smoothly on different devices, and the interface perfectly adapts to various screen sizes. Finally, she clicks the small house button in the top left corner and returns smoothly to the home page. This programming experience gives her a basic understanding of programming concepts and inspires her to continue exploring.
+Later that evening, Mei Lin picks up the tablet again to keep playing. The app runs smoothly on her family’s device and adjusts well to the screen size. Before bedtime, she taps the house-shaped “Home” button in the top corner and returns to the main page, proud of her progress and eager to tell her parents what she made her robot do.
+
+# 👧 Scenario Sketch: Sophie’s Word Block Journey
+Sophie clicks the “WORD BLOCK” button from the home screen and enters a new workspace that looks slightly more advanced than the picture block mode. The blocks now contain short, readable phrases like “Move Forward” or “Repeat 3 Times,” with simple icons to help her understand their purpose.
+
+She starts by dragging a “Start” block into the coding area and builds a short sequence using labeled blocks. When she presses the run button, her robotic pet on the screen follows the instructions—turning, moving, and making sounds just as she planned.
+
+Curious to try something new, Sophie explores blocks like “Repeat” and adjusts the numbers to experiment. When something doesn’t work, the app shows helpful suggestions like “Check your order” or highlights the block that needs fixing. Sophie enjoys the trial-and-error process and feels encouraged when her solution works. She completes the challenge and chooses to move to the next level, excited to learn more.
+
+# 🧍‍♀️Scenario Sketch: Amira’s Text Coding Challenge
+Amira selects the “TEXT CODE” option from the main menu and is brought to a clean, focused interface where she can write code using typed instructions. The layout includes a reference guide and space to test her own commands.
+
+She types a few simple instructions to make the robotic pet move and respond. The pet reacts immediately on screen, giving her clear feedback as each line runs. When she encounters an error, the system highlights the issue and offers a hint to help her correct it.
+
+Amira experiments with more advanced structures, adjusting the logic to create different movement patterns or interactive responses. She appreciates the freedom of typing her own ideas and feels empowered by the control she has over the robot's behavior. After completing the challenge, she saves her progress and unlocks a new lesson with more complex concepts to explore.
