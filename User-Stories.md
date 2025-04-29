@@ -119,28 +119,110 @@ As a user, I want the application to be more efficient and responsive so that I 
 
 # Sprint 2
 ### User Story 1
-As a user, I want the dragging process of the picture blocks to be smoother so that I can easily create sequences without frustration.  
+As a user, I want the button colors for image blocks to align with the new design system so that the interface looks cohesive and modern.  
 **Acceptance Criteria**:  
-- The dragging of picture blocks should have responsive feedback and minimal lag.  
-- Users can drag and drop blocks seamlessly without any interruptions.  
+- All image block button colors should match the new design.  
+- Hover and focus states must be consistent across all buttons.  
+**Estimated Time**: 4 hours  
+**Priority**: Medium  
+
+### User Story 2
+As a user, I want the sidebar toggle button to be more visible so that I can easily access it.  
+**Acceptance Criteria**:  
+- The size of the sidebar toggle button should be increased.  
+- The button color should be set to black for better visibility.  
+**Estimated Time**: 3 hours  
+**Priority**: Medium  
+
+### User Story 3
+As a user, I want the gap between the main workspace and the sidebar to be reduced so that the layout feels more compact and organized.  
+**Acceptance Criteria**:  
+- The spacing between the main panel and sidebar should be minimized.  
+**Estimated Time**: 2 hours  
+**Priority**: Low  
+
+### User Story 4
+As a user, I want the "Run", "Stop", and "Upload" buttons to be positioned closer to the workspace so that they are easier to access.  
+**Acceptance Criteria**:  
+- The buttons should be aligned logically near the workspace edge.  
+- Padding and margins should be standardized with other UI components.  
+**Estimated Time**: 3 hours  
+**Priority**: Medium  
+
+### User Story 1
+As a user, I want the outcome space located below the program space to display the results of my program execution, so that I can easily understand the outcome of my actions.  
+**Acceptance Criteria**:  
+- The outcome space updates in real-time to show the results of the program execution.  
+- Successful actions are clearly indicated.  
+- The layout of the outcome space is user-friendly and allows for easy reading of the displayed information.   
+**Estimated Time**: 3 hours  
+**Priority**: High  
+
+### User Story 5
+As a user, I want to see a visual glow effect when selecting blocks in the workspace so that I can easily identify which block is active.  
+**Acceptance Criteria**:  
+- Blocks in the workspace and toolbar should exhibit a glow effect when selected or hovered over.  
+**Estimated Time**: 4 hours  
+**Priority**: Medium  
+
+### User Story 6
+As a user, I want a short sound effect to play when I click on a block so that I receive auditory feedback for my actions.  
+**Acceptance Criteria**:  
+- A sound effect should play upon clicking any block.  
+**Estimated Time**: 2 hours  
+**Priority**: Low  
+
+### User Story 7
+As a user, I want the dragging and dropping of blocks to feel smoother so that I can interact with the interface more efficiently.  
+**Acceptance Criteria**:  
+- Dragging and dropping should be seamless with minimal lag.  
+- Connected blocks should be draggable together.  
+**Estimated Time**: 5 hours  
+**Priority**: High  
+
+### User Story 8
+As a user, I want blocks to automatically adhere to each other when they are close, making it easier to connect them without precise alignment.  
+**Acceptance Criteria**:  
+- Blocks should connect smoothly when dragged near each other.  
+- The magnetic snapping feature should feel natural.  
+**Estimated Time**: 4 hours  
+**Priority**: High  
+
+### User Story 9
+As a user, I want the Repeat Block to allow embedding of other blocks so that I can create complex sequences easily.  
+**Acceptance Criteria**:  
+- The Repeat Block should support embedding and connection of other blocks.  
+- It should allow size adjustments and record embedded block information.  
 **Estimated Time**: 6 hours  
 **Priority**: High  
 
-### User Story 2
-As a user, I want the picture blocks to connect more fluidly so that I can create programs without hassle.  
+### User Story 10
+As a user, I want the Repeat Block to manage execution counts and iterate correctly so that I can automate tasks reliably.  
 **Acceptance Criteria**:  
-- The connection points of picture blocks should be clearly defined for easy linking.  
-- When blocks are brought close to each other, they should snap into place smoothly.  
-**Estimated Time**: 4.5 hours  
+- The Repeat Block must support three connection-point types.  
+- It should manage and reset the repeat count accurately, including nested blocks.  
+- Errors in the sub-sequence should halt further repeats and provide feedback.  
+**Estimated Time**: 8 hours  
 **Priority**: High  
 
-### User Story 3
-As a user, I want the interface to be more visually appealing so that my programming experience is enjoyable.  
+### User Story 11
+As a user, I want the Repeat Block interface to have clear visual features so that I can easily understand its functionality.  
 **Acceptance Criteria**:  
-- The color scheme and layout of the interface should be modern and engaging.  
-- Visual elements should be consistent and enhance usability without being distracting.  
-**Estimated Time**: 7.5 hours  
+- The Repeat Block should have a left notch for a previous connector.  
+- The central container should dynamically resize based on nested blocks.  
+**Estimated Time**: 5 hours  
 **Priority**: Medium  
+
+### User Story 12
+As a user, I want to see a visual counter for the current iteration while the Repeat Block is executing so that I can track progress easily.  
+**Acceptance Criteria**:  
+- A counter should display the current iteration number in real-time.  
+- The counter should reset when the loop completes or restarts.  
+**Estimated Time**: 3 hours  
+**Priority**: Medium
+
+
+
 
 ### User Story 4
 As a user, I want to use the "Start Virtual" block to initiate code execution in the virtual environment so that I can test and debug my program before applying it to the physical robot.  
@@ -188,14 +270,7 @@ As a user, I want to ensure that the "Start Physical" block is excluded from the
 **Priority**: High
 
 
-### User Story 9
-As a user, I want to use the Repeat block to execute a sequence of actions multiple times so that I can automate repetitive tasks in my program.  
-**Acceptance Criteria**:  
-- The Repeat block allows me to enclose a sequence of blocks that will be executed repeatedly.  
-- I can set the number of repetitions by placing a token in one of the designated spaces on the Repeat block.  
-- The enclosed blocks execute the specified number of times without errors.  
-**Estimated Time**: 7.5 hours  
-**Priority**: High  
+
 
 ### User Story 10
 As a user, I want to adjust the number of repetitions by moving the token to different spaces on the Repeat block so that I can easily modify the loop count without rewriting the code.  
@@ -215,15 +290,6 @@ As a user, I want to nest Repeat blocks within each other so that I can create c
 **Estimated Time**: 9 hours  
 **Priority**: Medium  
 
-### User Story 12
-As a user, I want to see a visual indicator of the current iteration count while the Repeat block is executing so that I can track the progress of the loop.  
-**Acceptance Criteria**:  
-- While the Repeat block is running, a visual indicator (e.g., a counter) shows the current iteration number.  
-- The indicator updates in real-time as the loop progresses.  
-- The indicator resets when the loop completes or restarts.  
-**Estimated Time**: 7.5 hours  
-**Priority**: Medium  
-
 ### User Story 13
 As a user, I want to stop the Repeat block mid-execution if needed so that I can interrupt a long or unnecessary loop.  
 **Acceptance Criteria**:  
@@ -237,14 +303,7 @@ As a user, I want to stop the Repeat block mid-execution if needed so that I can
 ***
 
 # Sprint 3
-### User Story 1
-As a user, I want the outcome space located below the program space to display the results of my program execution, so that I can easily understand the outcome of my actions.  
-**Acceptance Criteria**:  
-- The outcome space updates in real-time to show the results of the program execution.  
-- Successful actions are clearly indicated.  
-- The layout of the outcome space is user-friendly and allows for easy reading of the displayed information.   
-**Estimated Time**: 3 hours  
-**Priority**: High  
+
 
 ### User Story 2
 As a user, I want the outcome space to display any error messages encountered during program execution, so that I can troubleshoot if necessary.  
