@@ -123,7 +123,7 @@ As a user, I want the button colors for image blocks to align with the new desig
 **Acceptance Criteria**:  
 - All image block button colors should match the new design.  
 - Hover and focus states must be consistent across all buttons.  
-**Estimated Time**: 4 hours  
+**Estimated Time**: 2 hours  
 **Priority**: Medium  
 
 ### User Story 2
@@ -131,14 +131,14 @@ As a user, I want the sidebar toggle button to be more visible so that I can eas
 **Acceptance Criteria**:  
 - The size of the sidebar toggle button should be increased.  
 - The button color should be set to black for better visibility.  
-**Estimated Time**: 3 hours  
+**Estimated Time**: 1 hours  
 **Priority**: Medium  
 
 ### User Story 3
 As a user, I want the gap between the main workspace and the sidebar to be reduced so that the layout feels more compact and organized.  
 **Acceptance Criteria**:  
 - The spacing between the main panel and sidebar should be minimized.  
-**Estimated Time**: 2 hours  
+**Estimated Time**: 1 hours  
 **Priority**: Low  
 
 ### User Story 4
@@ -146,7 +146,7 @@ As a user, I want the "Run", "Stop", and "Upload" buttons to be positioned close
 **Acceptance Criteria**:  
 - The buttons should be aligned logically near the workspace edge.  
 - Padding and margins should be standardized with other UI components.  
-**Estimated Time**: 3 hours  
+**Estimated Time**: 1 hours  
 **Priority**: Medium  
 
 ### User Story 5
@@ -155,7 +155,7 @@ As a user, I want the outcome space located below the program space to display t
 - The outcome space updates in real-time to show the results of the program execution.  
 - Successful actions are clearly indicated.  
 - The layout of the outcome space is user-friendly and allows for easy reading of the displayed information.   
-**Estimated Time**: 3 hours  
+**Estimated Time**: 2 hours  
 **Priority**: High  
 
 ### User Story 6
@@ -164,22 +164,22 @@ As a user, I want the outcome space to display each action taken by the virtual 
 - After pressing the "Play" button, the outcome space updates in real-time to show actions such as "go left," "go right," and "reach the destination."  
 - Each action is listed sequentially in the outcome space as it occurs during execution.  
 - The information is presented in a clear and readable format.  
-**Estimated Time**: 6 hours  
+**Estimated Time**: 2 hours  
 **Priority**: High  
 
 ### User Story 7
 As a user, I want to see a visual glow effect when selecting blocks in the workspace so that I can easily identify which block is active.  
 **Acceptance Criteria**:  
 - Blocks in the workspace and toolbar should exhibit a glow effect when selected or hovered over.  
-**Estimated Time**: 4 hours  
+**Estimated Time**: 8 hours  
 **Priority**: Medium  
 
 ### User Story 8
 As a user, I want a short sound effect to play when I click on a block so that I receive auditory feedback for my actions.  
 **Acceptance Criteria**:  
 - A sound effect should play upon clicking any block.  
-**Estimated Time**: 2 hours  
-**Priority**: Low  
+**Estimated Time**: 8 hours  
+**Priority**: Medium  
 
 ### User Story 9
 As a user, I want the dragging and dropping of blocks to feel smoother so that I can interact with the interface more efficiently.  
