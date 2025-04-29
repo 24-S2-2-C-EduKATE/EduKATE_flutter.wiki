@@ -28,7 +28,7 @@ In this sprint, our objective is to enhance the interactivity and functionality 
 | Drag Interaction    | Optimize block dragging responsiveness          | **1 Members**  |  
 | Block Connection    | Improve snapping and linking behavior           | **1 Members**  |  
 | Execution Logic     | Implement environment-based code execution      | **1 Members**    |  
-| Repeat Block Features | Support repeat logic, nesting, stop, and indicators | **2 Members** |  
+| Repeat Block Features | Implement the prototype of the repeat block | **2 Members** |  
 | UI Enhancement      | Improve visual design and consistency           | **1 Members**  |  
 
 ## Deliverables  
@@ -45,7 +45,7 @@ In this sprint, our objective is to enhance the interactivity and functionality 
 | Week   | Task                                   | Milestones                                      |  
 |--------|----------------------------------------|------------------------------------------------|  
 | Week 1 | Block dragging/snapping, UI polish    | Basic interactivity improved; UI visuals updated |  
-| Week 2 | Execution logic, core Repeat features | Environment execution working; loop logic functional |  
-| Week 3 | Nesting, indicators, stop feature, QA | Full repeat functionality; system stable for release |  
+| Week 2 | Execution logic, basic Repeat block shape | Environment execution working; loop logic functional |  
+| Week 3 | embedding function, recording function, stop feature, QA | Full repeat functionality; system stable for release |  
 
 📢 **By the end of Sprint 2, users will enjoy a smoother, more engaging programming experience with clear interactions, environment-adaptive execution, and powerful repeat logic tools!**
