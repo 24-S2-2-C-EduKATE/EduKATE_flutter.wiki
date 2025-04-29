@@ -149,7 +149,7 @@ As a user, I want the "Run", "Stop", and "Upload" buttons to be positioned close
 **Estimated Time**: 3 hours  
 **Priority**: Medium  
 
-### User Story 1
+### User Story 5
 As a user, I want the outcome space located below the program space to display the results of my program execution, so that I can easily understand the outcome of my actions.  
 **Acceptance Criteria**:  
 - The outcome space updates in real-time to show the results of the program execution.  
@@ -158,21 +158,30 @@ As a user, I want the outcome space located below the program space to display t
 **Estimated Time**: 3 hours  
 **Priority**: High  
 
-### User Story 5
+### User Story 6
+As a user, I want the outcome space to display each action taken by the virtual dog after I press the "Play" button for the "Start Virtual" block, so that I can track the sequence of movements and confirm that the program is executing as intended.  
+**Acceptance Criteria**:  
+- After pressing the "Play" button, the outcome space updates in real-time to show actions such as "go left," "go right," and "reach the destination."  
+- Each action is listed sequentially in the outcome space as it occurs during execution.  
+- The information is presented in a clear and readable format.  
+**Estimated Time**: 6 hours  
+**Priority**: High  
+
+### User Story 7
 As a user, I want to see a visual glow effect when selecting blocks in the workspace so that I can easily identify which block is active.  
 **Acceptance Criteria**:  
 - Blocks in the workspace and toolbar should exhibit a glow effect when selected or hovered over.  
 **Estimated Time**: 4 hours  
 **Priority**: Medium  
 
-### User Story 6
+### User Story 8
 As a user, I want a short sound effect to play when I click on a block so that I receive auditory feedback for my actions.  
 **Acceptance Criteria**:  
 - A sound effect should play upon clicking any block.  
 **Estimated Time**: 2 hours  
 **Priority**: Low  
 
-### User Story 7
+### User Story 9
 As a user, I want the dragging and dropping of blocks to feel smoother so that I can interact with the interface more efficiently.  
 **Acceptance Criteria**:  
 - Dragging and dropping should be seamless with minimal lag.  
@@ -180,7 +189,7 @@ As a user, I want the dragging and dropping of blocks to feel smoother so that I
 **Estimated Time**: 5 hours  
 **Priority**: High  
 
-### User Story 8
+### User Story 10
 As a user, I want blocks to automatically adhere to each other when they are close, making it easier to connect them without precise alignment.  
 **Acceptance Criteria**:  
 - Blocks should connect smoothly when dragged near each other.  
@@ -188,7 +197,7 @@ As a user, I want blocks to automatically adhere to each other when they are clo
 **Estimated Time**: 4 hours  
 **Priority**: High  
 
-### User Story 9
+### User Story 11
 As a user, I want the Repeat Block to allow embedding of other blocks so that I can create complex sequences easily.  
 **Acceptance Criteria**:  
 - The Repeat Block should support embedding and connection of other blocks.  
@@ -196,7 +205,7 @@ As a user, I want the Repeat Block to allow embedding of other blocks so that I 
 **Estimated Time**: 6 hours  
 **Priority**: High  
 
-### User Story 10
+### User Story 12
 As a user, I want the Repeat Block to manage execution counts and iterate correctly so that I can automate tasks reliably.  
 **Acceptance Criteria**:  
 - The Repeat Block must support three connection-point types.  
@@ -205,7 +214,7 @@ As a user, I want the Repeat Block to manage execution counts and iterate correc
 **Estimated Time**: 8 hours  
 **Priority**: High  
 
-### User Story 11
+### User Story 13
 As a user, I want the Repeat Block interface to have clear visual features so that I can easily understand its functionality.  
 **Acceptance Criteria**:  
 - The Repeat Block should have a left notch for a previous connector.  
@@ -213,7 +222,7 @@ As a user, I want the Repeat Block interface to have clear visual features so th
 **Estimated Time**: 5 hours  
 **Priority**: Medium  
 
-### User Story 12
+### User Story 14
 As a user, I want to see a visual counter for the current iteration while the Repeat Block is executing so that I can track progress easily.  
 **Acceptance Criteria**:  
 - A counter should display the current iteration number in real-time.  
@@ -223,8 +232,10 @@ As a user, I want to see a visual counter for the current iteration while the Re
 
 
 
+***
 
-### User Story 4
+# Sprint 3
+### User Story 1
 As a user, I want to use the "Start Virtual" block to initiate code execution in the virtual environment so that I can test and debug my program before applying it to the physical robot.  
 **Acceptance Criteria**:  
 - The "Start Virtual" block is clearly labeled and easy to find in the block library.  
@@ -233,7 +244,7 @@ As a user, I want to use the "Start Virtual" block to initiate code execution in
 **Estimated Time**: 7.5 hours  
 **Priority**: High  
 
-### User Story 5
+### User Story 2
 As a user, I want to use the "Start Physical" block to upload and execute code on the physical robotic dog so that I can control its movements in the real world.  
 **Acceptance Criteria**:  
 - The "Start Physical" block is clearly labeled and easy to find in the block library.  
@@ -242,7 +253,7 @@ As a user, I want to use the "Start Physical" block to upload and execute code o
 **Estimated Time**: 7.5 hours  
 **Priority**: High  
 
-### User Story 6
+### User Story 3
 As a user, I want to differentiate between the specialized blocks for "Start Virtual" and "Start Physical" so that I can intuitively identify and use specific commands relevant to each environment.  
 **Acceptance Criteria**:  
 - The "Start Virtual" block allows for specific commands (e.g., moving up, down, left, right) that are designed for virtual execution.
@@ -251,7 +262,7 @@ As a user, I want to differentiate between the specialized blocks for "Start Vir
 **Priority**: High 
 
 
-### User Story 7
+### User Story 4
 As a user, I want to ensure that the "Start Virtual" block is excluded from the code when uploading to the physical robot so that the physical dog only executes relevant commands.  
 **Acceptance Criteria**:  
 - The system automatically removes or ignores the "Start Virtual" block when the "Upload" button is pressed.  
@@ -260,7 +271,7 @@ As a user, I want to ensure that the "Start Virtual" block is excluded from the 
 **Estimated Time**: 7.5 hours  
 **Priority**: High  
 
-### User Story 8
+### User Story 5
 As a user, I want to ensure that the "Start Physical" block is excluded from the code when running in the virtual environment so that the virtual dog only executes relevant commands.  
 **Acceptance Criteria**:  
 - The system automatically removes or ignores the "Start Physical" block when the "Play" button is pressed.  
@@ -272,7 +283,7 @@ As a user, I want to ensure that the "Start Physical" block is excluded from the
 
 
 
-### User Story 10
+### User Story 6
 As a user, I want to adjust the number of repetitions by moving the token to different spaces on the Repeat block so that I can easily modify the loop count without rewriting the code.  
 **Acceptance Criteria**:  
 - I can drag and drop the token to different spaces on the Repeat block to change the number of repetitions.  
@@ -281,7 +292,7 @@ As a user, I want to adjust the number of repetitions by moving the token to dif
 **Estimated Time**: 6 hours  
 **Priority**: High  
 
-### User Story 11
+### User Story 7
 As a user, I want to nest Repeat blocks within each other so that I can create complex looping structures for advanced programming tasks.  
 **Acceptance Criteria**:  
 - I can place one Repeat block inside another to create nested loops.  
@@ -290,7 +301,7 @@ As a user, I want to nest Repeat blocks within each other so that I can create c
 **Estimated Time**: 9 hours  
 **Priority**: Medium  
 
-### User Story 13
+### User Story 8
 As a user, I want to stop the Repeat block mid-execution if needed so that I can interrupt a long or unnecessary loop.  
 **Acceptance Criteria**:  
 - A "Stop" button or command is available to halt the execution of the Repeat block.  
@@ -300,12 +311,8 @@ As a user, I want to stop the Repeat block mid-execution if needed so that I can
 **Priority**: Medium  
 
 
-***
 
-# Sprint 3
-
-
-### User Story 2
+### User Story 9
 As a user, I want the outcome space to display any error messages encountered during program execution, so that I can troubleshoot if necessary.  
 **Acceptance Criteria**:  
 - The outcome space shows error messages clearly when encountered.  
@@ -314,7 +321,7 @@ As a user, I want the outcome space to display any error messages encountered du
 **Priority**: High  
 
 
-### User Story 3
+### User Story 10
 As a user, I want to receive an error message if I try to run code with only a "Start Virtual" block and no other commands, so that I can correct my program before execution.  
 **Acceptance Criteria**:  
 - If I press the "Play" button with only a "Start Virtual" block and no other blocks, an error message is displayed.  
@@ -323,16 +330,7 @@ As a user, I want to receive an error message if I try to run code with only a "
 **Estimated Time**: 4.5 hours  
 **Priority**: Medium  
 
-### User Story 4
-As a user, I want the outcome space to display each action taken by the virtual dog after I press the "Play" button for the "Start Virtual" block, so that I can track the sequence of movements and confirm that the program is executing as intended.  
-**Acceptance Criteria**:  
-- After pressing the "Play" button, the outcome space updates in real-time to show actions such as "go left," "go right," and "reach the destination."  
-- Each action is listed sequentially in the outcome space as it occurs during execution.  
-- The information is presented in a clear and readable format.  
-**Estimated Time**: 6 hours  
-**Priority**: High  
-
-### User Story 5
+### User Story 11
 As a user, I want to receive an error message if I try to upload code with only a "Start Physical" block and no other commands, so that I can ensure the physical robot has instructions to follow.  
 **Acceptance Criteria**:  
 - If I press the "Upload" button with only a "Start Physical" block and no other blocks, an error message is displayed.  
@@ -341,7 +339,7 @@ As a user, I want to receive an error message if I try to upload code with only 
 **Estimated Time**: 4.5 hours  
 **Priority**: Medium  
 
-### User Story 6
+### User Story 12
 As a user, I want the system to return a corresponding string for each block executed in the background after I press the "Upload" button for the "Start Physical" block, so that I can verify the commands being sent to the physical robot.  
 **Acceptance Criteria**:  
 - After pressing the "Upload" button, the system generates and displays a string for each block executed, indicating the actions performed by the physical robot.  
@@ -350,7 +348,7 @@ As a user, I want the system to return a corresponding string for each block exe
 **Estimated Time**: 7 hours  
 **Priority**: High  
 
-### User Story 7
+### User Story 13
 As a user, I want the process of executing each block to be perfectly transmitted after I press the "Upload" button for the "Start Physical" block, so that I can ensure that the commands are accurately sent to the physical robot in the correct order.  
 **Acceptance Criteria**:  
 - After pressing the "Upload" button, the system captures and logs the execution order of each block in real-time.  
@@ -360,7 +358,7 @@ As a user, I want the process of executing each block to be perfectly transmitte
 **Estimated Time**: 8 hours  
 **Priority**: High  
 
-### User Story 8
+### User Story 14
 As a user, I want to receive an error message if I place commands in the wrong context by using specialized blocks after the "Start Physical" or "Start Virtual" blocks, so that I can ensure correct command usage.  
 **Acceptance Criteria**:  
 If a specialized block that is only valid for "Start Virtual" is placed after the "Start Physical" block, an error message is displayed. 
