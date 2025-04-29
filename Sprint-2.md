@@ -14,10 +14,9 @@ In this sprint, our objective is to enhance the interactivity and functionality 
 - Provide system feedback (e.g., warnings) when incompatible blocks are used  
 
 **3. Enhance Repeat Block Functionality**  
-- Support token-controlled repeat counts (user-defined loop limits)  
-- Enable nested Repeat blocks for complex logic  
-- Add visual progress indicators (e.g., loop counters, highlights)  
-- Introduce a "Stop" feature to halt loop execution mid-process  
+- Implement the basic shape of the repeat block.​
+- Allow other blocks to be embedded within the repeat block.​
+- Record the information of the blocks that are embedded in the repeat block. 
 
 **4. User Interface Improvement**  
 - Modernize the layout and visual design (colors, block shapes, spacing)  
