@@ -23,14 +23,24 @@ Team members also answered questions from tutors and clients regarding the proce
 
 
 ### Stakeholder Feedback
-- 客户提到在某些设备上 block 仍有轻微卡顿。
-- 建议进一步优化连接动画效果。
+- **Tutor** suggested that we should strengthen communication and collaboration with the client.
+- **Client** provided the following feedback:
+  - They are satisfied with the current separated functional modules.
+  - They look forward to the integration of all features into a complete version.
+  - They expect the Repeat Block to be more functional, as it is currently just a shape model.
+  - They suggested a clearer distinction between the *virtual* and *physical* modules.
 
 ### Product Backlog Update
-- 基于反馈，我们添加了以下新 Backlog 项：
-  - 优化移动动画
-  - 增加触发范围的容错设计
-  - 计划开发 Repeat Block 功能
+Based on the feedback, we have added the following items to the Product Backlog:
+
+- **Merge all branches**: Integrate all separated branches into the main branch so that the full set of functionalities is available in a unified version.
+- **Enhance the Repeat Block**: Enable the block to accept numeric input, allowing the user to set the repeat times and execute the block sequence accordingly.
+- **Differentiate virtual and physical modules**:
+  - *Virtual Module*: Clicking **Virtual Start** triggers the virtual dog to navigate the maze on the UI (**implemented**).
+  - *Physical Module*: Clicking **Physical Start** sends the connected block actions to the backend, which will later be used to control a physical robot dog (**in progress**).
 
 ### Next Steps
-- 下一轮 Sprint 将聚焦于 Repeat Block 功能开发和动画细化。
+- **This week**: Complete the task of merging all development branches.
+- **During Sprint 3**:
+  - Finalize the Repeat Block logic with runtime repeat execution.
+  - Implement the backend connection for the Physical Start feature to prepare for integration with the physical robot dog.
