@@ -214,22 +214,6 @@ As a user, I want the Repeat Block to manage execution counts and iterate correc
 **Estimated Time**: 8 hours  
 **Priority**: High  
 
-### User Story 13
-As a user, I want the Repeat Block interface to have clear visual features so that I can easily understand its functionality.  
-**Acceptance Criteria**:  
-- The Repeat Block should have a left notch for a previous connector.  
-- The central container should dynamically resize based on nested blocks.  
-**Estimated Time**: 5 hours  
-**Priority**: Medium  
-
-### User Story 14
-As a user, I want to see a visual counter for the current iteration while the Repeat Block is executing so that I can track progress easily.  
-**Acceptance Criteria**:  
-- A counter should display the current iteration number in real-time.  
-- The counter should reset when the loop completes or restarts.  
-**Estimated Time**: 3 hours  
-**Priority**: Medium
-
 
 
 ***
@@ -280,10 +264,24 @@ As a user, I want to ensure that the "Start Physical" block is excluded from the
 **Estimated Time**: 7.5 hours  
 **Priority**: High
 
-
-
-
 ### User Story 6
+As a user, I want the Repeat Block interface to have clear visual features so that I can easily understand its functionality.  
+**Acceptance Criteria**:  
+- The Repeat Block should have a left notch for a previous connector.  
+- The central container should dynamically resize based on nested blocks.  
+**Estimated Time**: 5 hours  
+**Priority**: Medium  
+
+### User Story 7
+As a user, I want to see a visual counter for the current iteration while the Repeat Block is executing so that I can track progress easily.  
+**Acceptance Criteria**:  
+- A counter should display the current iteration number in real-time.  
+- The counter should reset when the loop completes or restarts.  
+**Estimated Time**: 3 hours  
+**Priority**: Medium
+
+
+### User Story 8
 As a user, I want to adjust the number of repetitions by moving the token to different spaces on the Repeat block so that I can easily modify the loop count without rewriting the code.  
 **Acceptance Criteria**:  
 - I can drag and drop the token to different spaces on the Repeat block to change the number of repetitions.  
@@ -292,7 +290,7 @@ As a user, I want to adjust the number of repetitions by moving the token to dif
 **Estimated Time**: 6 hours  
 **Priority**: High  
 
-### User Story 7
+### User Story 9
 As a user, I want to nest Repeat blocks within each other so that I can create complex looping structures for advanced programming tasks.  
 **Acceptance Criteria**:  
 - I can place one Repeat block inside another to create nested loops.  
@@ -301,7 +299,7 @@ As a user, I want to nest Repeat blocks within each other so that I can create c
 **Estimated Time**: 9 hours  
 **Priority**: Medium  
 
-### User Story 8
+### User Story 10
 As a user, I want to stop the Repeat block mid-execution if needed so that I can interrupt a long or unnecessary loop.  
 **Acceptance Criteria**:  
 - A "Stop" button or command is available to halt the execution of the Repeat block.  
@@ -312,7 +310,7 @@ As a user, I want to stop the Repeat block mid-execution if needed so that I can
 
 
 
-### User Story 9
+### User Story 11
 As a user, I want the outcome space to display any error messages encountered during program execution, so that I can troubleshoot if necessary.  
 **Acceptance Criteria**:  
 - The outcome space shows error messages clearly when encountered.  
@@ -321,7 +319,7 @@ As a user, I want the outcome space to display any error messages encountered du
 **Priority**: High  
 
 
-### User Story 10
+### User Story 12
 As a user, I want to receive an error message if I try to run code with only a "Start Virtual" block and no other commands, so that I can correct my program before execution.  
 **Acceptance Criteria**:  
 - If I press the "Play" button with only a "Start Virtual" block and no other blocks, an error message is displayed.  
@@ -330,7 +328,7 @@ As a user, I want to receive an error message if I try to run code with only a "
 **Estimated Time**: 4.5 hours  
 **Priority**: Medium  
 
-### User Story 11
+### User Story 13
 As a user, I want to receive an error message if I try to upload code with only a "Start Physical" block and no other commands, so that I can ensure the physical robot has instructions to follow.  
 **Acceptance Criteria**:  
 - If I press the "Upload" button with only a "Start Physical" block and no other blocks, an error message is displayed.  
@@ -339,7 +337,7 @@ As a user, I want to receive an error message if I try to upload code with only 
 **Estimated Time**: 4.5 hours  
 **Priority**: Medium  
 
-### User Story 12
+### User Story 14
 As a user, I want the system to return a corresponding string for each block executed in the background after I press the "Upload" button for the "Start Physical" block, so that I can verify the commands being sent to the physical robot.  
 **Acceptance Criteria**:  
 - After pressing the "Upload" button, the system generates and displays a string for each block executed, indicating the actions performed by the physical robot.  
@@ -348,7 +346,7 @@ As a user, I want the system to return a corresponding string for each block exe
 **Estimated Time**: 7 hours  
 **Priority**: High  
 
-### User Story 13
+### User Story 15
 As a user, I want the process of executing each block to be perfectly transmitted after I press the "Upload" button for the "Start Physical" block, so that I can ensure that the commands are accurately sent to the physical robot in the correct order.  
 **Acceptance Criteria**:  
 - After pressing the "Upload" button, the system captures and logs the execution order of each block in real-time.  
@@ -358,7 +356,7 @@ As a user, I want the process of executing each block to be perfectly transmitte
 **Estimated Time**: 8 hours  
 **Priority**: High  
 
-### User Story 14
+### User Story 16
 As a user, I want to receive an error message if I place commands in the wrong context by using specialized blocks after the "Start Physical" or "Start Virtual" blocks, so that I can ensure correct command usage.  
 **Acceptance Criteria**:  
 If a specialized block that is only valid for "Start Virtual" is placed after the "Start Physical" block, an error message is displayed. 
