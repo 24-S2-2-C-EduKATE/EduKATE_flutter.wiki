@@ -1,9 +1,9 @@
 = EduKATE Project - Sprint 3: Advanced Execution and Feedback Mechanisms =
 
-== Sprint 3 Goals ==
+**Sprint 3 Goals
 In this sprint, our objective is to further enhance the picture block programming system by implementing advanced execution controls, improving loop functionality, and providing comprehensive feedback mechanisms. This will ensure a seamless and intuitive experience for users working in both virtual and physical environments.
 
-=== Goals List ===
+**Goals List 
 '''1. Implement Environment-Specific Execution'''
 • Develop "Start Virtual" and "Start Physical" blocks for initiating code execution  
 • Automatically exclude irrelevant blocks based on selected environment  
@@ -21,7 +21,7 @@ In this sprint, our objective is to further enhance the picture block programmin
 • Record and display physical robot command strings  
 • Ensure debugging transparency through execution history  
 
-== 📌 Task Allocation ==
+**📌 Task Allocation
 | Task | Description | Assignees |
 |------|-------------|-----------|
 | Environment-Specific Execution | Implement "Start Virtual" and "Start Physical" blocks | '''1 Member''' |
@@ -29,13 +29,13 @@ In this sprint, our objective is to further enhance the picture block programmin
 | User Feedback and Error Handling | Improve error messages and feedback mechanisms | '''1 Member''' |
 | Execution Logging | Implement logging of physical robot commands | '''1 Member''' |
 
-== Deliverables ==
+**Deliverables
 • Fully functional environment-specific execution blocks  
 • Enhanced Repeat Block with visual design and nesting capabilities  
 • Improved feedback system with error messages and confirmations  
 • Physical robot command logging for verification/debugging  
 
-== Version Control & Code Review ==
+**Version Control & Code Review
 '''Branching Strategy:''' 
 * feature/start-blocks  
 * feature/repeat-block-enhance  
@@ -44,7 +44,7 @@ In this sprint, our objective is to further enhance the picture block programmin
 
 '''Merge Strategy:''' Merge into main after testing and approval  
 
-== Timeline ==
+**Timeline
 | Week | Task | Milestones |
 |------|------|------------|
 | Week 1 | Implement Start blocks; Begin Repeat Block design | • Environment blocks functional<br>• Repeat Block shape implemented |
