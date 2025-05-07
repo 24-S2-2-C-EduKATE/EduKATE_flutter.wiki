@@ -1,9 +1,9 @@
 = EduKATE Project - Sprint 3: Advanced Execution and Feedback Mechanisms =
 
-**Sprint 3 Goals
+** Sprint 3 Goals
 In this sprint, our objective is to further enhance the picture block programming system by implementing advanced execution controls, improving loop functionality, and providing comprehensive feedback mechanisms. This will ensure a seamless and intuitive experience for users working in both virtual and physical environments.
 
-**Goals List 
+** Goals List 
 '''1. Implement Environment-Specific Execution'''
 • Develop "Start Virtual" and "Start Physical" blocks for initiating code execution  
 • Automatically exclude irrelevant blocks based on selected environment  
