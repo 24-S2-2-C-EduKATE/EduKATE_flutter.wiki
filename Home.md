@@ -3,7 +3,7 @@
 - [Project Vision](Project-Vision)
 - [Team Responsibility](Team-Responsibility)
 - [Requirement Documents](https://github.com/24-S2-2-C-EduKATE/EduKATE_flutter/blob/3bac94bcf02126750f1cdb3f835dafa068584edb/Picture%20Block%20Infomation.pdf)
-- [Development Process]()
+- [Development Process](https://github.com/24-S2-2-C-EduKATE/EduKATE_flutter/blob/main/Development%20Process%20Document.pdf)
 - [Poster](https://github.com/24-S2-2-C-EduKATE/EduKATE_flutter/blob/main/poster_final.pdf)
 
 ## User Experience Design
