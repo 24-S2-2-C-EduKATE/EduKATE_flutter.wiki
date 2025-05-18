@@ -7,6 +7,6 @@ Client meetings recorded as below:
 - [C_Week7,2025‐04‐16](C_Week7,2025‐04‐16)
 - [C_Week8,2025‐04‐23](C_Week8,2025‐04‐23)
 - [C_Week9,2025‐04‐30](C_Week9,2025‐04‐30)
-- [C_Week10,2025‐05‐07](C_Week9,2025‐05‐07)
+- [C_Week10,2025‐05‐07](C_Week10,2025‐05‐07)
 
 
