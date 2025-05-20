@@ -292,25 +292,6 @@ As a user, I want to receive an error message if I try to upload code with only 
 **Priority**: Medium  
 
 ### User Story 9
-As a user, I want the system to return a corresponding string for each block executed in the background after I press the "Upload" button for the "Start Physical" block, so that I can verify the commands being sent to the physical robot.  
-**Acceptance Criteria**:  
-- After pressing the "Upload" button, the system generates and displays a string for each block executed, indicating the actions performed by the physical robot.  
-- The strings are logged in real-time and are easily accessible for review.  
-- Each string accurately reflects the block's function and the command sent to the robot.  
-**Estimated Time**: 7 hours  
-**Priority**: High  
-
-### User Story 10
-As a user, I want the process of executing each block to be perfectly transmitted after I press the "Upload" button for the "Start Physical" block, so that I can ensure that the commands are accurately sent to the physical robot in the correct order.  
-**Acceptance Criteria**:  
-- After pressing the "Upload" button, the system captures and logs the execution order of each block in real-time.  
-- Each block executed results in a corresponding string being returned, accurately reflecting the action performed.  
-- The strings are displayed in the outcome space in the exact sequence they were executed.  
-- There are no discrepancies between the order of blocks executed and the strings returned.  
-**Estimated Time**: 8 hours  
-**Priority**: High  
-
-### User Story 11
 As a user, I want to receive an error message if I place commands in the wrong context by using specialized blocks after the "Start Physical" or "Start Virtual" blocks, so that I can ensure correct command usage.  
 **Acceptance Criteria**:  
 If a specialized block that is only valid for "Start Virtual" is placed after the "Start Physical" block, an error message is displayed. 
