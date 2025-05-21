@@ -8,6 +8,7 @@
 - [Poster](https://github.com/24-S2-2-C-EduKATE/EduKATE_flutter/blob/main/poster_final.pdf)
 - [System Architecture](https://github.com/24-S2-2-C-EduKATE/EduKATE_flutter/blob/main/doc/Class%20Diagram.png)
 - [Delivery Plan](https://github.com/24-S2-2-C-EduKATE/EduKATE_flutter/blob/main/doc/Delivery%20Plan.pdf)
+- [Delivery Plan with sign](https://github.com/24-S2-2-C-EduKATE/EduKATE_flutter/blob/main/doc/delivery%20plan%20with%20sign.pdf)
 
 ## User Experience Design
 - [User Stories](User-Stories)
